@@ -6,3 +6,7 @@
 	path = ltcodes
 	url = https://github.com/ello-lithuania/ltcodes
 	subdir = r/ltcodes
+[submodule "vardadieniai"]
+	path = vardadieniai
+	url = https://github.com/ello-lithuania/lietuviski-vardadieniai
+	subdir = r/vardadieniai
