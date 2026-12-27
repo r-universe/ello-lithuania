@@ -2,6 +2,18 @@
 	path = .registry
 	url = https://github.com/ello-lithuania/ello-lithuania.r-universe.dev
 	branch = HEAD
+[submodule "appliancecost"]
+	path = appliancecost
+	url = https://github.com/ello-lithuania/appliance-cost
+	subdir = r/appliancecost
+[submodule "campbattery"]
+	path = campbattery
+	url = https://github.com/ello-lithuania/camp-battery
+	subdir = r/campbattery
+[submodule "gardenvolume"]
+	path = gardenvolume
+	url = https://github.com/ello-lithuania/garden-volume
+	subdir = r/gardenvolume
 [submodule "ltcodes"]
 	path = ltcodes
 	url = https://github.com/ello-lithuania/ltcodes
@@ -10,3 +22,7 @@
 	path = vardadieniai
 	url = https://github.com/ello-lithuania/lietuviski-vardadieniai
 	subdir = r/vardadieniai
+[submodule "workshopunits"]
+	path = workshopunits
+	url = https://github.com/ello-lithuania/workshop-units
+	subdir = r/workshopunits
